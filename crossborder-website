@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crossborder Consultant | PTE & IELTS Preparation</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:#f5f5f5;
+}
+
+header{
+background:#002b5c;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#0a4da3;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:#e6eef9;
+padding:60px;
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+color:#002b5c;
+}
+
+.section{
+padding:40px;
+background:white;
+margin:20px;
+border-radius:8px;
+}
+
+.section h2{
+color:#002b5c;
+}
+
+.contact-box{
+background:#f0f6ff;
+padding:20px;
+border-radius:8px;
+}
+
+footer{
+background:#002b5c;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+.social a{
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+color:#0a4da3;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Crossborder Consultant</h1>
+<p>PTE & IELTS Preparation | Study Abroad Consultant</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#courses">Courses</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h1>Start Your Journey Abroad</h1>
+<p>PTE & IELTS Preparation with Expert Teacher</p>
+<h3>Teacher: Sir Usama</h3>
+</div>
+
+<div class="section" id="about">
+<h2>About Us</h2>
+
+<p>
+Crossborder Consultant provides professional preparation for 
+<strong>PTE Academic</strong> and <strong>IELTS</strong> tests.
+</p>
+
+<p>
+Our teacher <strong>Sir Usama</strong> is an experienced instructor and consultant
+helping students achieve their dream of studying abroad.
+</p>
+
+<p>
+Head Office is located in <strong>Lahore</strong>.
+</p>
+
+</div>
+
+<div class="section" id="courses">
+
+<h2>Our Courses</h2>
+
+<ul>
+<li>PTE Academic Preparation</li>
+<li>IELTS Academic Preparation</li>
+<li>Study Visa Consultancy</li>
+<li>English Language Improvement</li>
+</ul>
+
+<p>
+Trainer: <strong>Sir Usama</strong> – PTE & IELTS Instructor and Consultant
+</p>
+
+</div>
+
+<div class="section contact-box" id="contact">
+
+<h2>Contact Information</h2>
+
+<h3>Branch Office</h3>
+
+<p>
+Location: Canal Road, Near TCS Office, Toba Tek Singh
+</p>
+
+<p>
+Teacher: <strong>Sir Usama</strong>
+</p>
+
+<p>
+Phone: +92 346 6865377
+</p>
+
+<h3>Head Office</h3>
+
+<p>
+Location: Lahore
+</p>
+
+<p>
+Manager: <strong>Nabeel</strong>
+</p>
+
+<p>
+Phone: 0302 4642945
+</p>
+
+<h3>Follow Us</h3>
+
+<div class="social">
+
+<p>Facebook | Instagram | LinkedIn | TikTok</p>
+
+<p>@crossborderconlutant</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 Crossborder Consultant | PTE & IELTS Preparation</p>
+
+</footer>
+
+</body>
+</html>
